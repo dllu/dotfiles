@@ -1,7 +1,7 @@
 Personal settings and configurations for my computers.
 
 The desktop uses [Catppuccin Latte](https://catppuccin.com/palette/) with a mauve
-accent: Helix, Neovim (including lualine), Alacritty, Rofi, Waybar, Sway/i3,
+accent: Helix, Neovim (including lualine), Alacritty, tmux, Rofi, Waybar, Sway/i3,
 Xresources, Fish, Bash, and directory listings.
 
 Run `./setup.sh` to link the configs into `$XDG_CONFIG_HOME` (defaulting to
@@ -16,6 +16,11 @@ lazy.nvim; on an existing installation, run `:Lazy sync` to install the theme an
 remove the old Nightfox plugin. Both editors and dircolors use truecolor.
 Alacritty's palette follows [catppuccin/alacritty](https://github.com/catppuccin/alacritty),
 with a darker selection for readable text.
+
+In tmux, press `Ctrl-b`, then `v` for side-by-side panes or `h` for stacked panes.
+Both splits open in the current directory. Press `Ctrl-b g` to switch between
+tmux mouse handling and Termius's native text selection. To copy with keys, press
+`Ctrl-b [`, move to the start, press `v`, extend the selection, and press `y`.
 
 Reload Sway/i3 with `Mod+Shift+c`, restart Waybar, and reopen your editors and
 shells after setup. Alacritty reloads its colors automatically; Rofi reads its
